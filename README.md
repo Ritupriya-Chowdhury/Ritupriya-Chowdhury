@@ -3,7 +3,7 @@
   from Bangladesh</h3>
 
 
-<p align="left"> <a href="https://github.com/ritupriya-chowdhury/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ritupriya-chowdhury" alt="ritupriya-chowdhury" /></a> </p>
+<p align="left"> <a href="https://github.com/ritupriya-chowdhury"><img src="https://github-profile-trophy.vercel.app/?username=ritupriya-chowdhury" alt="ritupriya-chowdhury" /></a> </p>
 
 - 👨‍💻 All of my projects are available at [https://ritupriya.vercel.app/](https://ritupriya.vercel.app/)
 
