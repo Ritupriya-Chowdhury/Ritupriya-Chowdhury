@@ -1,15 +1,10 @@
-<h1 align="center">Hi 👋, I'm Ritupriya</h1>
-<h3 align="center">A passionate coder
-  from Bangladesh</h3>
+<p align="left"> <a href="https://github.com/ritupriya-chowdhury"><img src="https://img.shields.io/badge/GitHub-Ritupriya--Chowdhury-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ritupriya Chowdhury GitHub" /></a> </p>
 
-
-<p align="left"> <a href="https://github.com/ritupriya-chowdhury"><img src="https://github-profile-trophy.vercel.app/?username=ritupriya-chowdhury" alt="ritupriya-chowdhury" /></a> </p>
-
-- 👨‍💻 All of my projects are available at [https://ritupriya.vercel.app/](https://ritupriya.vercel.app/)
+- 👨‍💻 All of my projects are available at [My Github](https://github.com/Ritupriya-Chowdhury)
 
 - 📫 How to reach me **ritupriyabgc@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1UvSE6981k5SaZFAQNMiCDIbqdGAV_KMl/view?usp=drive_link](https://drive.google.com/file/d/1UvSE6981k5SaZFAQNMiCDIbqdGAV_KMl/view?usp=drive_link)
+- 📄 Know about my experiences [MY CV](https://drive.google.com/file/d/1wPwL2vCGTrqGlLgEqtKvOXOecKYbgH2W/view)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
