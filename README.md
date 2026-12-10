@@ -46,10 +46,7 @@
 
 <!-- 1. Top Languages (With Percentages, Generated via GitHub Actions) -->
 <p align="center">
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritupriya-Chowdhury&layout=compact&theme=tokyonight&hide_border=true&hide=javascript,typescript,html,css" alt="Top Languages" />
-</p>
-
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ritupriya-Chowdhury&layout=compact&theme=tokyonight&hide_border=true&hide=javascript,typescript,html,css" alt="Top Languages" />
 </p>
 
 <!-- 2. Overall GitHub Stats -->
