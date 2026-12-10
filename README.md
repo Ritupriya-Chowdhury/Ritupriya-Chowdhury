@@ -44,14 +44,14 @@
   <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="40" height="40"/>
 </p>
 
-<!-- 1. Top Languages (Compact + Theme) -->
+<!-- 1. Top Languages (With Percentages, Generated via GitHub Actions) -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritupriya-Chowdhury&layout=compact&theme=tokyonight&hide_border=true&hide=javascript,typescript,html,css" alt="Top Languages" />
+  <img src="./profile/top-langs.svg" alt="Top Languages" />
 </p>
 
-<!-- 2. Overall GitHub Stats (Including Private Contributions) -->
+<!-- 2. Overall GitHub Stats -->
 <p align="center">
- <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ritupriya-Chowdhury&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ritupriya-Chowdhury&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <!-- 3. Streak Stats -->
