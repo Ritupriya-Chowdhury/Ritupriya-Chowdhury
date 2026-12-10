@@ -51,7 +51,7 @@
 
 <!-- 2. Overall GitHub Stats (Including Private Contributions) -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ritupriya-Chowdhury&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+ <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Ritupriya-Chowdhury&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <!-- 3. Streak Stats -->
