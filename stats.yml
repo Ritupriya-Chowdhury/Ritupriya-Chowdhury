@@ -1,1 +1,28 @@
+name: Generate GitHub Stats
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: stats-organization/github-readme-stats-action@v1
+        with:
+          username: Ritupriya-Chowdhury
+          token: ${{ secrets.GITHUB_TOKEN }}
+          stats_theme: tokyonight
+          stats_hide_border: "true"
+          stats_show_icons: "true"
+          langs_theme: tokyonight
+          langs_hide_border: "true"
+          langs_layout: compact
+          langs_hide: javascript,typescript,html,css
+          output_dir: profile
 
