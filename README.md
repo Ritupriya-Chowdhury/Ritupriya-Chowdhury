@@ -44,10 +44,11 @@
   <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="40" height="40"/>
 </p>
 
-<!-- 1. Top Languages (With Percentages, Generated via GitHub Actions) -->
+<!-- Shows all top languages -->
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ritupriya-Chowdhury&layout=compact&theme=tokyonight&hide_border=true&hide=javascript,typescript,html,css" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ritupriya-Chowdhury&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
+
 
 <!-- 2. Overall GitHub Stats -->
 <p align="center">
