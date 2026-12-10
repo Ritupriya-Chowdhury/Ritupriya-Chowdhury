@@ -44,8 +44,17 @@
   <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="40" height="40"/>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ritupriya-chowdhury&show_icons=true&locale=en&layout=compact" alt="ritupriya-chowdhury" /></p>
+<!-- 1. Top Languages (Compact + Theme) -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ritupriya-Chowdhury&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ritupriya-chowdhury&show_icons=true&locale=en" alt="ritupriya-chowdhury" /></p>
+<!-- 2. Overall GitHub Stats (Including Private Contributions) -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ritupriya-Chowdhury&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ritupriya-chowdhury&" alt="ritupriya-chowdhury" /></p>
+<!-- 3. Streak Stats -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
