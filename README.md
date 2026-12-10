@@ -46,7 +46,7 @@
 
 <!-- 1. Top Languages (Compact + Theme) -->
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ritupriya-Chowdhury&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Ritupriya-Chowdhury&theme=tokyonight&exclude=javascript,typescript,html,css" alt="Top Languages by Repo" />
 </p>
 
 <!-- 2. Overall GitHub Stats (Including Private Contributions) -->
