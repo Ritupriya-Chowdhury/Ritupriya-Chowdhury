@@ -57,8 +57,9 @@
 
 <!-- 3. Streak Stats -->
 <p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&timezone=Asia/Dhaka" alt="GitHub Streak" width="48%" />
   <img src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&mode=weekly&timezone=Asia/Dhaka&hide_total_contributions=true&hide_longest_streak=true" alt="Weekly Streak" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&timezone=Asia/Dhaka&hide_total_contributions=true&hide_longest_streak=true" alt="Current Streak" width="48%" />
 </p>
+
 
 
