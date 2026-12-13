@@ -57,5 +57,6 @@
 
 <!-- 3. Streak Stats -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&mode=weekly&timezone=Asia/Dhaka" alt="GitHub Weekly Streak" />
 </p>
+
