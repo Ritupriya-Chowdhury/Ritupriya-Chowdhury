@@ -12,12 +12,30 @@
 <a href="https://fb.com/ritupriya.chowdhury.5/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="ritupriya chowdhury" height="30" width="40" /></a>
 </p>
 
-<h3 align="left">Profile I Use:</h3>
+<h3 align="left">Profiles I Use:</h3>
 <p align="left">
-<a href="https://codeforces.com/profile/ritu_priya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="ritu_priya" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ritupriyabgc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ritupriyabgc" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/ritupriyabgc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="ritupriyabgc" height="30" width="40" /></a>
+  <a href="https://codeforces.com/profile/ritu_priya" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="Codeforces" height="30" width="40" /></a>
+  <a href="https://leetcode.com/ritupriyabgc" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" height="30" width="40" /></a>
+  <a href="https://www.geeksforgeeks.org/user/ritupriyabgc/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks" height="30" width="40" /></a>
 </p>
+
+<h3 align="left">Live Coding Stats:</h3>
+<p align="center">
+  <a href="https://codeforces.com/profile/ritu_priya">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=ritu_priya" alt="Codeforces stats" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/ritupriyabgc">
+    <img src="https://leetcard.jacoblin.cool/ritupriyabgc?ext=contest" alt="LeetCode stats" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://www.geeksforgeeks.org/user/ritupriyabgc/">
+    <img src="https://gfgstatscard.vercel.app/ritupriyabgc" alt="GeeksforGeeks stats" />
+  </a>
+</p>
+
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
