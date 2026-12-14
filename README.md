@@ -21,19 +21,9 @@
 
 <h3 align="left">Live Coding Stats:</h3>
 <p align="center">
-  <a href="https://codeforces.com/profile/ritu_priya">
-    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=ritu_priya" alt="Codeforces stats" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://leetcode.com/ritupriyabgc">
-    <img src="https://leetcard.jacoblin.cool/ritupriyabgc?ext=contest" alt="LeetCode stats" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://www.geeksforgeeks.org/user/ritupriyabgc/">
-    <img src="https://gfgstatscard.vercel.app/ritupriyabgc" alt="GeeksforGeeks stats" />
-  </a>
+  <a href="https://codeforces.com/profile/ritu_priya"><img align="top" width="32%" src="https://codeforces-readme-stats.vercel.app/api/card?username=ritu_priya" alt="Codeforces stats" /></a>
+  <a href="https://leetcode.com/ritupriyabgc"><img align="top" width="32%" src="https://leetcard.jacoblin.cool/ritupriyabgc?ext=contest" alt="LeetCode stats" /></a>
+  <a href="https://www.geeksforgeeks.org/user/ritupriyabgc/"><img align="top" width="32%" src="https://gfgstatscard.vercel.app/ritupriyabgc" alt="GeeksforGeeks stats" /></a>
 </p>
 
 
