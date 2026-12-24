@@ -4,7 +4,7 @@
 
 - 📫 How to reach me **ritupriyabgc@gmail.com**
 
-- 📄 Know about my experiences [MY CV](https://drive.google.com/file/d/1wPwL2vCGTrqGlLgEqtKvOXOecKYbgH2W/view)
+- 📄 Know about my experiences [MY CV](https://drive.google.com/file/d/1feIOISHh4qbuh49IRAe3XlziBwv4z1rp/view)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
