@@ -67,18 +67,18 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&hide_current_streak=true&hide_longest_streak=true" />
-    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&hide_current_streak=true&hide_longest_streak=true" alt="Total Contributions" />
+    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=default&hide_border=true&card_width=200&hide_current_streak=true&hide_longest_streak=true" alt="Total Contributions" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&mode=weekly&hide_total_contributions=true&hide_longest_streak=true" />
-    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&mode=weekly&hide_total_contributions=true&hide_longest_streak=true" alt="Weekly Streak" />
+    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=default&hide_border=true&card_width=200&mode=weekly&hide_total_contributions=true&hide_longest_streak=true" alt="Weekly Streak" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&hide_total_contributions=true&hide_longest_streak=true" />
-    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&hide_total_contributions=true&hide_longest_streak=true" alt="Current Streak" />
+    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=default&hide_border=true&card_width=200&hide_total_contributions=true&hide_longest_streak=true" alt="Current Streak" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&hide_total_contributions=true&hide_current_streak=true" />
-    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=tokyonight&hide_border=true&card_width=200&hide_total_contributions=true&hide_current_streak=true" alt="Longest Streak" />
+    <img width="200" src="https://streak-stats.demolab.com?user=Ritupriya-Chowdhury&theme=default&hide_border=true&card_width=200&hide_total_contributions=true&hide_current_streak=true" alt="Longest Streak" />
   </picture>
-</p>
+</p> 
